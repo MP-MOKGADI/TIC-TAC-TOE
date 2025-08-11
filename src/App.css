@@ -1,0 +1,162 @@
+body {
+  font-family: 'Pacifico', cursive;
+}
+
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+/* .logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+} */
+
+/* .logo {
+  position: fixed;    
+  top: 10px;          
+  right: 20px;        
+  height: 50px;       
+  width: auto;
+  z-index: 1000;      
+} */
+
+.logo {
+  position: fixed;
+  top: 10px;       
+  left: 20px;      
+  height: 50px;    
+  width: auto;
+  z-index: 1000;   
+}
+
+
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  font-size: 2.5rem;
+  background: #f2f2f2;
+  border: 2px solid #333;
+  cursor: pointer;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+/* button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+} */
+/* .button {
+  position: fixed;   
+  top: 10px;         
+  right: 20px;       
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 1000;     
+} */
+
+ /* light mode and dark mode */
+ :root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --square-bg: #f0f0f0;
+  --square-border: #333;
+  --button-bg: #333;
+  --button-text: #fff;
+  --square-hover: #e0e0e0;
+}
+
+body.dark {
+  --bg-color: #1e1e1e;
+  --text-color: #ffffff;
+  --square-bg: #2e2e2e;
+  --square-border: #ccc;
+  --button-bg: #555;
+  --button-text: #fff;
+  --square-hover: #444;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.square {
+  background-color: var(--square-bg);
+  color: var(--text-color);
+  border: 2px solid var(--square-border);
+  font-size: 2.5rem;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.square:hover {
+  background-color: var(--square-hover);
+}
+.button {
+  position: fixed;   
+  top: 10px;         
+  right: 20px;       
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 1000;     
+} 
+
+/* button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  padding: 0.5rem 1rem;
+  margin: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+} */
+
+button:hover {
+  opacity: 0.8;
+}
+
+ 
